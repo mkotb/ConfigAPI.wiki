@@ -1,4 +1,4 @@
-Naming strategies are a method ConfigAPI uses to change java field names to match YAML conventions. By default, the API assumes the fields are using the camel case convention, supporting both upper and lower conventions (`thisWorks`, `AsDoesThis`). Naming strategies are under the internal package, however if one wanted to they could extensify this to their own wants/needs as explained in [Writing your Own Strategy](#Writing your own Strategy).
+Naming strategies are a method ConfigAPI uses to change java field names to match YAML conventions. By default, the API assumes the fields are using the camel case convention, supporting both upper and lower conventions (`thisWorks`, `AsDoesThis`). Naming strategies are under the internal package, however if one wanted to they could extensify this to their own wants/needs as explained in [Writing your Own Strategy](#writing-your-own-strategy).
 
 ## Built-in Strategies
 
