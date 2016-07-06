@@ -1,4 +1,4 @@
-ConfigAPI supports a variety of types for you to use in your configuration structures, this page will be a quick and easy reference to all the types it natively supports. You can add your own adapters to the API and as a result be able to convert types which are not natively supported, you can find out on how to do that here (Wiki page WIP). To put it simply, here are a list of types that are supported:
+ConfigAPI supports a variety of types for you to use in your configuration structures, this page will be a quick and easy reference to all the types it natively supports. You can add your own adapters to the API and as a result be able to convert types which are not natively supported, you can find out on how to do that [here](https://github.com/mkotb/ConfigAPI/wiki/Adapters). To put it simply, here are a list of types that are supported:
 
 * All primitives
 * java.util.Collection (includes List, Queue, and Set)
