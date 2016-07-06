@@ -6,6 +6,7 @@ ConfigAPI supports a variety of types for you to use in your configuration struc
 * java.util.Map (if implementation is specified, it will be treated as **any other object**)
 * java.util.Date
 * java.sql.Date
+* java.util.uuid
 * Arrays of any type
 * java.util.concurrent.atomic classes
 * org.bukkit.Color
