@@ -4,7 +4,15 @@ Welcome to the ConfigAPI wiki! To put it simply, this API will make managing con
 
 ## Installing using Maven
 
-Soon enough, this project will be put on maven central for anyone to add as a dependency easily. Until then, you must install it to your own Sonatype or install to your local maven repo by running `mvn clean install` on this project.
+Add this to your maven project using the following:
+
+```xml
+<dependency>
+  <groupId>xyz.mkotb</groupId>
+  <artifactId>config-api</artifactId>
+  <version>1.0</version>
+</dependency>
+```
 
 ## Creating your first config
 
